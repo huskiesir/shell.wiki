@@ -1,7 +1,8 @@
 # 背景介绍
 各位在https访问的时候，是不是经常遇到不安全的链接这种提示？比如：
 
-<img width="599" alt="image" src="https://github.com/huskiesir/shell/assets/45967454/545fa3b9-adb7-4dc0-b4b5-61263d9cff03">
+<img width="558" alt="image" src="https://github.com/huskiesir/shell/assets/45967454/14033578-d678-4fb9-b817-c1113b18989a">
+
 
 针对这种情况，就需要我们提供ssl证书，本文章就拿自签名证书这种情况来说。我们需要把ssl应用证书的公钥、私钥配置在nginx上，然后把生成的根证书添加到个人电脑上，只有这样在访问https网站的时候，才不会提示不安全的链接。为此，专门写了这个shell脚本来自动生成相关的证书文件。
 
